@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "semantic_limitations": "Structural metadata only. This report does not infer story quality, speech meaning, B-roll status, privacy, or emotional fit; those require human playback.",
+  "tracks": {
+    "count": 4,
+    "types": {
+      "audio": 2,
+      "video": 2
+    }
+  },
+  "timeline": {
+    "duration_us": 12000000,
+    "duration_seconds": 12.0,
+    "main_video": {
+      "selection": {
+        "method": "greatest union coverage; earliest track wins an exact tie",
+        "candidate_count": 2,
+        "ambiguous": false
+      },
+      "segment_count": 5,
+      "gaps": [
+        {
+          "start_us": 5000000,
+          "end_us": 6000000,
+          "duration_us": 1000000,
+          "position": "interior"
+        },
+        {
+          "start_us": 11000000,
+          "end_us": 12000000,
+          "duration_us": 1000000,
+          "position": "tail"
+        }
+      ],
+      "overlaps": [
+        {
+          "start_us": 7500000,
+          "end_us": 8000000,
+          "duration_us": 500000
+        }
+      ]
+    }
+  },
+  "source_audio_proxy": {
+    "method": "Main-video material has_audio and segment volume metadata only. Unknown includes missing evidence or no declared source audio.",
+    "runs": [
+      {
+        "start_us": 0,
+        "end_us": 3000000,
+        "duration_us": 3000000,
+        "state": "live",
+        "clip_count": 1
+      },
+      {
+        "start_us": 3000000,
+        "end_us": 5000000,
+        "duration_us": 2000000,
+        "state": "muted",
+        "clip_count": 1
+      },
+      {
+        "start_us": 6000000,
+        "end_us": 8000000,
+        "duration_us": 2000000,
+        "state": "unknown",
+        "clip_count": 1
+      },
+      {
+        "start_us": 7500000,
+        "end_us": 10000000,
+        "duration_us": 2500000,
+        "state": "live",
+        "clip_count": 1
+      },
+      {
+        "start_us": 10000000,
+        "end_us": 11000000,
+        "duration_us": 1000000,
+        "state": "unknown",
+        "clip_count": 1
+      }
+    ]
+  },
+  "audio_cue_groups": {
+    "method": "Audio pieces sharing one internal material reference are joined when separated by no more than 250 milliseconds; identifiers and names are omitted.",
+    "groups": [
+      {
+        "start_us": 2500000,
+        "end_us": 5500000,
+        "duration_us": 3000000,
+        "kind": "music",
+        "piece_count": 2
+      },
+      {
+        "start_us": 5800000,
+        "end_us": 6000000,
+        "duration_us": 200000,
+        "kind": "sound_effect",
+        "piece_count": 1
+      },
+      {
+        "start_us": 8000000,
+        "end_us": 9000000,
+        "duration_us": 1000000,
+        "kind": "voice",
+        "piece_count": 1
+      },
+      {
+        "start_us": 9500000,
+        "end_us": 10500000,
+        "duration_us": 1000000,
+        "kind": "unknown",
+        "piece_count": 1
+      }
+    ]
+  },
+  "unresolved_references": {
+    "primary_material_references": 2,
+    "extra_material_references": 1,
+    "total": 3
+  },
+  "warnings": [
+    "1 extra material reference was unresolved.",
+    "2 segment material references were unresolved."
+  ]
+}

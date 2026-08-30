@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vlog Timeline QA"
+  short_description: "Audit long-form vlogs without changing the timeline"
+  default_prompt: "Use $vlog-timeline-qa to audit this vlog timeline and separate structural evidence from decisions that require watching and listening."

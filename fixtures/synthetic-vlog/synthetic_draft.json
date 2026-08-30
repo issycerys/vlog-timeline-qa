@@ -1,0 +1,164 @@
+{
+  "id": "DO_NOT_LEAK_DRAFT_ID",
+  "name": "DO_NOT_LEAK_PROJECT_NAME",
+  "duration": 12000000,
+  "materials": {
+    "videos": [
+      {
+        "id": "DO_NOT_LEAK_VIDEO_A_ID",
+        "type": "video",
+        "has_audio": true,
+        "name": "DO_NOT_LEAK_VIDEO_A.mov",
+        "path": "/Users/example/DO_NOT_LEAK_VIDEO_A.mov"
+      },
+      {
+        "id": "DO_NOT_LEAK_VIDEO_B_ID",
+        "type": "video",
+        "has_audio": true,
+        "name": "DO_NOT_LEAK_VIDEO_B.mov",
+        "path": "/Users/example/DO_NOT_LEAK_VIDEO_B.mov"
+      },
+      {
+        "id": "DO_NOT_LEAK_VIDEO_C_ID",
+        "type": "video",
+        "has_audio": false,
+        "name": "DO_NOT_LEAK_VIDEO_C.mov",
+        "path": "/Users/example/DO_NOT_LEAK_VIDEO_C.mov"
+      },
+      {
+        "id": "DO_NOT_LEAK_VIDEO_D_ID",
+        "type": "video",
+        "has_audio": true,
+        "name": "DO_NOT_LEAK_VIDEO_D.mov",
+        "path": "/Users/example/DO_NOT_LEAK_VIDEO_D.mov"
+      },
+      {
+        "id": "DO_NOT_LEAK_OVERLAY_ID",
+        "type": "video",
+        "has_audio": false,
+        "name": "DO_NOT_LEAK_OVERLAY.png",
+        "path": "/Users/example/DO_NOT_LEAK_OVERLAY.png"
+      }
+    ],
+    "audios": [
+      {
+        "id": "DO_NOT_LEAK_MUSIC_ID",
+        "type": "music",
+        "name": "DO_NOT_LEAK_MUSIC.wav",
+        "path": "/Users/example/DO_NOT_LEAK_MUSIC.wav"
+      },
+      {
+        "id": "DO_NOT_LEAK_SFX_ID",
+        "type": "sound_effect",
+        "name": "DO_NOT_LEAK_SFX.wav",
+        "path": "/Users/example/DO_NOT_LEAK_SFX.wav"
+      },
+      {
+        "id": "DO_NOT_LEAK_VOICE_ID",
+        "type": "voiceover",
+        "name": "DO_NOT_LEAK_VOICE.wav",
+        "path": "/Users/example/DO_NOT_LEAK_VOICE.wav"
+      }
+    ],
+    "audio_fades": [
+      {
+        "id": "DO_NOT_LEAK_KNOWN_EXTRA_ID",
+        "type": "fade"
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "DO_NOT_LEAK_MAIN_TRACK_ID",
+      "type": "video",
+      "segments": [
+        {
+          "id": "DO_NOT_LEAK_SEGMENT_1_ID",
+          "material_id": "DO_NOT_LEAK_VIDEO_A_ID",
+          "target_timerange": {"start": 0, "duration": 3000000},
+          "volume": 1.0,
+          "extra_material_refs": ["DO_NOT_LEAK_KNOWN_EXTRA_ID"]
+        },
+        {
+          "id": "DO_NOT_LEAK_SEGMENT_2_ID",
+          "material_id": "DO_NOT_LEAK_VIDEO_B_ID",
+          "target_timerange": {"start": 3000000, "duration": 2000000},
+          "volume": 0.0
+        },
+        {
+          "id": "DO_NOT_LEAK_SEGMENT_3_ID",
+          "material_id": "DO_NOT_LEAK_VIDEO_C_ID",
+          "target_timerange": {"start": 6000000, "duration": 2000000},
+          "volume": 1.0
+        },
+        {
+          "id": "DO_NOT_LEAK_SEGMENT_4_ID",
+          "material_id": "DO_NOT_LEAK_VIDEO_D_ID",
+          "target_timerange": {"start": 7500000, "duration": 2500000},
+          "volume": 0.8
+        },
+        {
+          "id": "DO_NOT_LEAK_SEGMENT_5_ID",
+          "material_id": "DO_NOT_LEAK_MISSING_VIDEO_ID",
+          "target_timerange": {"start": 10000000, "duration": 1000000},
+          "volume": 1.0
+        }
+      ]
+    },
+    {
+      "id": "DO_NOT_LEAK_OVERLAY_TRACK_ID",
+      "type": "video",
+      "segments": [
+        {
+          "id": "DO_NOT_LEAK_OVERLAY_SEGMENT_ID",
+          "material_id": "DO_NOT_LEAK_OVERLAY_ID",
+          "target_timerange": {"start": 2000000, "duration": 2000000},
+          "volume": 0.0
+        }
+      ]
+    },
+    {
+      "id": "DO_NOT_LEAK_AUDIO_TRACK_1_ID",
+      "type": "audio",
+      "segments": [
+        {
+          "id": "DO_NOT_LEAK_MUSIC_PIECE_1_ID",
+          "material_id": "DO_NOT_LEAK_MUSIC_ID",
+          "target_timerange": {"start": 2500000, "duration": 1500000},
+          "volume": 0.5
+        },
+        {
+          "id": "DO_NOT_LEAK_MUSIC_PIECE_2_ID",
+          "material_id": "DO_NOT_LEAK_MUSIC_ID",
+          "target_timerange": {"start": 4100000, "duration": 1400000},
+          "volume": 0.25
+        },
+        {
+          "id": "DO_NOT_LEAK_SFX_PIECE_ID",
+          "material_id": "DO_NOT_LEAK_SFX_ID",
+          "target_timerange": {"start": 5800000, "duration": 200000},
+          "volume": 1.0,
+          "extra_material_refs": ["DO_NOT_LEAK_MISSING_EXTRA_ID"]
+        }
+      ]
+    },
+    {
+      "id": "DO_NOT_LEAK_AUDIO_TRACK_2_ID",
+      "type": "audio",
+      "segments": [
+        {
+          "id": "DO_NOT_LEAK_VOICE_PIECE_ID",
+          "material_id": "DO_NOT_LEAK_VOICE_ID",
+          "target_timerange": {"start": 8000000, "duration": 1000000},
+          "volume": 1.0
+        },
+        {
+          "id": "DO_NOT_LEAK_UNKNOWN_AUDIO_PIECE_ID",
+          "material_id": "DO_NOT_LEAK_MISSING_AUDIO_ID",
+          "target_timerange": {"start": 9500000, "duration": 1000000},
+          "volume": 1.0
+        }
+      ]
+    }
+  ]
+}
